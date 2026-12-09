@@ -1,0 +1,8 @@
+                    precision    recall  f1-score   support
+
+not_readmitted_30d     0.9154    0.7627    0.8321     18106
+    readmitted_30d     0.1840    0.4314    0.2580      2246
+
+          accuracy                         0.7262     20352
+         macro avg     0.5497    0.5971    0.5451     20352
+      weighted avg     0.8347    0.7262    0.7687     20352

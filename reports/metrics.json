@@ -1,0 +1,67 @@
+{
+  "dataset": "data/diabetic_data.csv (downloaded separately from UCI)",
+  "n_rows": 101766,
+  "n_patients": 71518,
+  "n_features": 16,
+  "train_rows": 61076,
+  "validation_rows": 20338,
+  "test_rows": 20352,
+  "train_patients": 42910,
+  "validation_patients": 14304,
+  "test_patients": 14304,
+  "patient_group_overlap": false,
+  "positive_rate_all": 0.11159915885462728,
+  "positive_rate_test": 0.11035770440251573,
+  "average_precision_no_skill_baseline": 0.11035770440251573,
+  "selected_model_by_validation_average_precision": "hist_gradient_boosting",
+  "roc_auc_test": 0.6402331884689342,
+  "average_precision_test": 0.1955384604221551,
+  "threshold_selected_on_validation_max_f1": 0.12821904535886244,
+  "recall_test_at_selected_threshold": 0.43143365983971504,
+  "precision_test_at_selected_threshold": 0.18404558404558405,
+  "f1_test_at_selected_threshold": 0.25802156836639595,
+  "recall_test_at_0.5": 0.003561887800534283,
+  "precision_test_at_0.5": 0.5714285714285714,
+  "f1_test_at_0.5": 0.007079646017699115,
+  "confusion_matrix_test_at_selected_threshold": [
+    [
+      13810,
+      4296
+    ],
+    [
+      1277,
+      969
+    ]
+  ],
+  "confusion_matrix_test_at_0.5": [
+    [
+      18100,
+      6
+    ],
+    [
+      2238,
+      8
+    ]
+  ],
+  "features": [
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "race",
+    "gender",
+    "age",
+    "max_glu_serum",
+    "A1Cresult",
+    "insulin",
+    "change",
+    "diabetesMed"
+  ],
+  "split": "patient-grouped train/validation/test; 60/20/20 approximate; seeds 2026/43",
+  "model_selection": "highest validation average precision; threshold selected by validation F1; test set reserved for final evaluation",
+  "target": "readmitted == '<30'"
+}
